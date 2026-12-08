@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="fr">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Site personnel de Samar Wali, étudiante en informatique de gestion.">
+  <title>Contact | Samar Wali</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+  <header>
+    <div class="brand">
+      <h1>SAMAR WALI</h1>
+      <p>Diplômée en Informatique de Gestion - Spécialité Business Intelligence | Étudiante en cycle d'ingénieur(IIT)
+      </p>
+    </div>
+    <div><strong>Sfax, Tunisie</strong><br><a style="color:white"
+        href="mailto:samarwali51@gmail.com">samarwali51@gmail.com</a></div>
+  </header>
+  <nav aria-label="Navigation principale"><a href="index.html">Accueil</a>
+    <a href="parcours.html">Parcours</a>
+    <a href="competences.html">Compétences</a>
+    <a href="stages.html">Stages</a>
+    <a href="evenements.html">Formations</a>
+    <a href="projets.html">Projets</a>
+    <a href="passions.html">Passions</a>
+    <a href="quiz.html">Quiz</a>
+    <a href="contact.html" class="active">Contact</a>
+    <a href="temoignage.html">IIT</a>
+  </nav>
+  <main>
+
+    <section class="panel">
+      <p class="eyebrow">Échangeons</p>
+      <h2>Me contacter</h2>
+      <p>Vous pouvez utiliser le formulaire ci-dessous pour préparer un message par e-mail.</p>
+      <form action="mailto:samarwali51@gmail.com" method="post" enctype="text/plain">
+        <label for="nom">Nom complet</label><input id="nom" name="Nom" required>
+        <label for="email">Adresse e-mail</label><input id="email" name="Email" type="email" required>
+        <label for="sujet">Sujet</label><input id="sujet" name="Sujet" required>
+        <label for="message">Votre message</label><textarea id="message" name="Message" required></textarea>
+        <button class="btn" type="submit">Envoyer par e-mail</button>
+      </form>
+      <p class="muted">Le formulaire utilise votre application de messagerie. Son fonctionnement dépend de la
+        configuration de votre ordinateur.</p>
+    </section>
+
+  </main>
+  <footer>© 2026 Samar Wali · Site web personnel réalisé dans le cadre de Programmation Web I</footer>
+</body>
+
+</html>

@@ -1,0 +1,535 @@
+
+/* ==========================================
+   1. RESET ET STYLE GENERAL
+========================================== */
+
+/* Appliquer box-sizing à tous les éléments
+   pour faciliter le calcul des dimensions */
+* {
+    box-sizing: border-box;
+}
+
+/* Style général de la page */
+body {
+    margin: 0; /* Supprimer les marges par défaut */
+
+    /* Définir la police utilisée dans tout le site */
+    font-family: Arial, Helvetica, sans-serif;
+
+    /* Couleur de fond de la page */
+    background: #faf8ff;
+
+    /* Couleur du texte */
+    color: #25213a;
+
+    /* Espacement entre les lignes */
+    line-height: 1.65;
+}
+
+
+/* ==========================================
+   2. HEADER
+========================================== */
+
+/* Personnalisation de l'en-tête du site */
+header {
+    /* Dégradé de couleurs violet */
+    background: linear-gradient(120deg, #4c1d95, #6d28d9);
+
+    color: white;
+
+    /* Espacement intérieur */
+    padding: 28px 7%;
+
+    /* Afficher les éléments horizontalement */
+    display: flex;
+
+    /* Centrer verticalement les éléments */
+    align-items: center;
+
+    /* Espacer les éléments horizontalement */
+    justify-content: space-between;
+
+    gap: 20px;
+
+    /* Permettre le retour à la ligne si nécessaire */
+    flex-wrap: wrap;
+}
+
+/* Style du titre principal */
+.brand h1 {
+    margin: 0;
+    font-size: 1.8rem;
+    letter-spacing: 0.5px;
+}
+
+/* Style du paragraphe dans le header */
+.brand p {
+    margin: 4px 0 0;
+    color: #f3e8ff;
+}
+
+
+/* ==========================================
+   3. BARRE DE NAVIGATION
+========================================== */
+
+/* Personnalisation de la barre de navigation */
+nav {
+    background: white;
+    padding: 12px 5%;
+
+    /* Afficher les liens horizontalement */
+    display: flex;
+
+    /* Espacement entre les liens */
+    gap: 8px;
+
+    /* Centrer les liens */
+    justify-content: center;
+
+    /* Permettre le retour à la ligne */
+    flex-wrap: wrap;
+
+    /* Ajouter une ombre légère */
+    box-shadow: 0 3px 12px #25134412;
+
+    /* Garder la navigation visible pendant le défilement */
+    position: sticky;
+
+    /* Fixer la navigation en haut */
+    top: 0;
+
+    /* Définir la priorité d'affichage */
+    z-index: 5;
+}
+
+/* Style des liens de navigation */
+nav a {
+    color: #4c1d95;
+
+    /* Supprimer le soulignement */
+    text-decoration: none;
+
+    padding: 8px 12px;
+
+    /* Arrondir les coins */
+    border-radius: 9px;
+
+    font-weight: 700;
+    font-size: 0.92rem;
+}
+
+/* Style au passage de la souris
+   et du lien de la page active */
+nav a:hover,
+nav a.active {
+    background: #fce7f3;
+    color: #4c1d95;
+}
+
+
+/* ==========================================
+   4. CONTENU PRINCIPAL
+========================================== */
+
+/* Définir la zone principale du site */
+main {
+    /* Largeur maximale du contenu */
+    max-width: 1250px;
+
+    /* Centrer horizontalement */
+    margin: 34px auto;
+
+    /* Espacement intérieur horizontal */
+    padding: 0 20px;
+
+    /* Hauteur minimale */
+    min-height: 60vh;
+}
+
+
+/* ==========================================
+   5. HERO, PANEL ET CARD
+========================================== */
+
+/* Style commun aux différentes sections */
+.hero,
+.panel,
+.card {
+    background: white;
+
+    /* Ajouter une bordure légère */
+    border: 1px solid #e7e1ef;
+
+    /* Arrondir les coins */
+    border-radius: 18px;
+
+    padding: 25px;
+
+    /* Ajouter une ombre légère */
+    box-shadow: 0 8px 25px #3420520a;
+}
+
+
+/* ==========================================
+   6. SECTION HERO
+========================================== */
+
+/* Organiser la présentation, les informations et la photo */
+.hero {
+    /* Dégradé très léger */
+    background: linear-gradient(130deg, #fff, #f5edff);
+
+    /* Utiliser CSS Grid pour organiser les colonnes */
+    display: grid;
+
+    /* Trois colonnes :
+       présentation, informations et photo */
+    grid-template-columns: minmax(0, 1.35fr) minmax(260px, 1fr) 250px;
+
+    /* Espacement entre les colonnes */
+    gap: 25px;
+
+    /* Centrer verticalement les éléments */
+    align-items: center;
+}
+
+
+/* ==========================================
+   7. PHOTO PERSONNELLE
+========================================== */
+
+/* Conteneur de la photo */
+.profile-photo {
+    width: 100%;
+    height: 315px;
+
+    /* Arrondir les coins de la photo */
+    border-radius: 25px;
+
+    /* Cacher les parties de l'image qui dépassent */
+    overflow: hidden;
+
+    /* Ajouter une bordure */
+    border: 2px solid #c4b5fd;
+
+    /* Ajouter une ombre */
+    box-shadow: 0 12px 30px rgba(76, 29, 149, 0.15);
+
+    /* Ajouter une transition lors du survol */
+    transition: all 0.4s ease;
+}
+
+/* Effet lorsque la souris passe sur la photo */
+.profile-photo:hover {
+    /* Déplacer légèrement la photo vers le haut */
+    transform: translateY(-6px);
+
+    /* Renforcer l'ombre */
+    box-shadow: 0 18px 35px rgba(76, 29, 149, 0.25);
+}
+
+/* Adapter l'image à son conteneur */
+.profile-photo img {
+    width: 100%;
+    height: 100%;
+
+    /* Garder les proportions et remplir le conteneur */
+    object-fit: cover;
+
+    /* Positionner l'image vers le haut */
+    object-position: center top;
+
+    /* Supprimer l'espace sous l'image */
+    display: block;
+}
+
+
+/* ==========================================
+   8. TITRES
+========================================== */
+
+/* Style des petits titres de présentation */
+.eyebrow {
+    color: #6d28d9;
+    font-weight: 800;
+
+    /* Transformer le texte en majuscules */
+    text-transform: uppercase;
+
+    /* Espacement entre les lettres */
+    letter-spacing: 1.5px;
+
+    font-size: 0.8rem;
+}
+
+/* Style des titres h2 */
+h2 {
+    color: #4c1d95;
+    line-height: 1.25;
+    margin-top: 0;
+}
+
+/* Style des titres h3 */
+h3 {
+    color: #6d28d9;
+    margin-bottom: 8px;
+}
+
+
+/* ==========================================
+   9. BOUTONS
+========================================== */
+
+/* Personnalisation du bouton principal */
+.btn {
+    /* Afficher le lien comme un bouton */
+    display: inline-block;
+
+    background: #6d28d9;
+    color: white;
+
+    /* Supprimer le soulignement */
+    text-decoration: none;
+
+    border: 0;
+    border-radius: 10px;
+
+    padding: 11px 17px;
+
+    font-weight: 700;
+
+    /* Afficher le curseur en forme de main */
+    cursor: pointer;
+}
+
+/* Changer la couleur au passage de la souris */
+.btn:hover {
+    background: #4c1d95;
+}
+
+
+/* ==========================================
+   10. ETIQUETTES DES COMPETENCES
+========================================== */
+
+/* Style des étiquettes de compétences */
+.pill {
+    display: inline-block;
+
+    background: #fce7f3;
+    color: #4c1d95;
+
+    padding: 5px 10px;
+
+    /* Donner une forme arrondie */
+    border-radius: 20px;
+
+    margin: 4px;
+
+    font-size: 0.88rem;
+    font-weight: 700;
+}
+
+
+/* ==========================================
+   11. GRILLE DES ELEMENTS
+========================================== */
+
+/* Organiser plusieurs cartes en grille */
+.grid {
+    display: grid;
+
+    /* Créer des colonnes automatiques
+       avec une largeur minimale de 220px */
+    grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+
+    /* Espacement entre les cartes */
+    gap: 16px;
+
+    margin: 18px 0;
+}
+
+
+/* ==========================================
+   12. LISTES ET TEXTES
+========================================== */
+
+/* Espacement à gauche des listes */
+ul {
+    padding-left: 22px;
+}
+
+/* Couleur des textes secondaires */
+.muted {
+    color: #6b6578;
+}
+
+/* Ligne de séparation */
+.line {
+    border: 0;
+    border-top: 1px solid #e7e1ef;
+    margin: 22px 0;
+}
+
+/* Zone d'information */
+.info {
+    background: #f5edff;
+
+    /* Ajouter une bordure à gauche */
+    border-left: 4px solid #6d28d9;
+
+    padding: 13px 16px;
+    border-radius: 8px;
+}
+
+
+/* ==========================================
+   13. FORMULAIRES
+========================================== */
+
+/* Style des étiquettes des champs */
+label {
+    display: block;
+    font-weight: 700;
+    margin: 13px 0 5px;
+}
+
+/* Style des champs de formulaire */
+input,
+textarea,
+select {
+    width: 100%;
+    padding: 11px 12px;
+
+    border: 1px solid #d8cde8;
+    border-radius: 9px;
+
+    /* Utiliser la même police que le site */
+    font: inherit;
+
+    background: white;
+}
+
+/* Hauteur minimale de la zone de texte */
+textarea {
+    min-height: 120px;
+
+    /* Autoriser le redimensionnement vertical */
+    resize: vertical;
+}
+
+
+/* ==========================================
+   14. QUESTIONS DU QUIZ
+========================================== */
+
+/* Espacement de chaque question */
+.question {
+    padding: 15px 0;
+
+    /* Ligne de séparation entre les questions */
+    border-bottom: 1px solid #e7e1ef;
+}
+
+/* Style de l'énoncé de chaque question */
+.question p {
+    font-weight: 700;
+    margin: 0 0 7px;
+}
+
+/* Style des réponses proposées */
+.question label {
+    font-weight: 400;
+    margin: 6px 0;
+}
+
+
+/* ==========================================
+   15. PIED DE PAGE (FOOTER)
+========================================== */
+
+/* Personnalisation du pied de page */
+footer {
+    text-align: center;
+
+    background: #211238;
+    color: #eee6fa;
+
+    padding: 22px;
+
+    /* Espacement au-dessus du footer */
+    margin-top: 45px;
+
+    font-size: 0.9rem;
+}
+
+
+/* ==========================================
+   16. RESPONSIVE DESIGN
+   Adaptation aux petits écrans
+========================================== */
+
+/* Appliquer ces règles lorsque la largeur
+   de l'écran est inférieure ou égale à 1050px */
+@media (max-width: 1050px) {
+
+    /* Passer à deux colonnes */
+    .hero {
+        grid-template-columns: minmax(0, 1.2fr) minmax(0, 1fr);
+    }
+
+    /* Placer la photo sur une nouvelle ligne */
+    .profile-photo {
+        grid-column: 1 / -1;
+
+        width: 250px;
+        height: 300px;
+
+        /* Centrer la photo */
+        margin: 10px auto;
+    }
+}
+
+
+/* ==========================================
+   17. VERSION MOBILE
+========================================== */
+
+/* Appliquer ces règles sur les écrans
+   dont la largeur est inférieure ou égale à 700px */
+@media (max-width: 700px) {
+
+    /* Adapter le header au téléphone */
+    header {
+        padding: 24px 5%;
+    }
+
+    /* Afficher les éléments du hero en une seule colonne */
+    .hero {
+        grid-template-columns: 1fr;
+    }
+
+    /* Centrer et adapter la photo */
+    .profile-photo {
+        grid-column: auto;
+        max-width: 280px;
+        margin: auto;
+    }
+
+    /* Désactiver le positionnement sticky sur mobile */
+    nav {
+        position: static;
+    }
+
+    /* Réduire l'espace au-dessus du contenu */
+    main {
+        margin-top: 22px;
+    }
+}
+
+
+/* ==========================================
+   FIN DU FICHIER CSS
+========================================== */
